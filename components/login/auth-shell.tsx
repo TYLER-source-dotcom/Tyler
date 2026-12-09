@@ -5,12 +5,12 @@ export function AuthShell({ children }: { children: React.ReactNode }) {
   return (
     <main className="relative isolate flex min-h-dvh flex-col">
       <Image
-        src="/images/water-bg.webp"
+        src="/images/login-bg.webp"
         alt=""
         fill
         priority
         sizes="100vw"
-        className="-z-20 object-cover object-[70%_center]"
+        className="-z-20 object-cover object-center"
       />
       <div
         aria-hidden="true"
